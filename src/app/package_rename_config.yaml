@@ -1,0 +1,64 @@
+# Default package rename configuration file for the application.
+package_rename_config:
+  android:
+    app_name: EssenceAppMapLibreImage
+    package_name: com.example.essenceAppMapLibreImage
+    override_old_package: com.example.essenceAppMapLibreImage
+
+  ios:
+    app_name: EssenceAppMapLibreImage
+    bundle_name: EssenceAppMapLibreImage
+    package_name: com.example.essenceAppMapLibreImage
+
+  linux:
+    app_name: EssenceAppMapLibreImage
+    package_name: com.example.essenceAppMapLibreImage
+    exe_name: EssenceAppMapLibreImage
+
+  macos:
+    app_name: EssenceAppMapLibreImage
+    package_name: com.example.essenceAppMapLibreImage
+    copyright_notice: Copyright © 2024 nventive. All rights reserved. # (String) The product copyright of the macos app.
+
+  web:
+    app_name: EssenceAppMapLibreImage
+    description: Application Template for Flutter # (String) The description of the web app and PWA.
+
+  windows:
+    app_name: EssenceAppMapLibreImage
+    organization: EssenceAppMapLibreImage
+    copyright_notice: Copyright © 2024 nventive. All rights reserved. # (String) The legal copyright of the windows app.
+    exe_name: EssenceAppMapLibreImage
+
+# Production package rename configuration file for the application.
+# Useful for the production environment when built from the CI.
+package_rename_config-Production:
+  android:
+    app_name: EssenceAppMapLibreImage
+    package_name: com.example.essenceAppMapLibreImage
+    override_old_package: com.example.essenceAppMapLibreImage
+
+  ios:
+    app_name: EssenceAppMapLibreImage
+    bundle_name: EssenceAppMapLibreImage
+    package_name: com.example.essenceAppMapLibreImage
+
+  linux:
+    app_name: EssenceAppMapLibreImage
+    package_name: com.example.essenceAppMapLibreImage
+    exe_name: EssenceAppMapLibreImage
+
+  macos:
+    app_name: EssenceAppMapLibreImage
+    package_name: com.example.essenceAppMapLibreImage
+    copyright_notice: Copyright © 2024 nventive. All rights reserved. # (String) The product copyright of the macos app.
+
+  web:
+    app_name: EssenceAppMapLibreImage
+    description: Application Template for Flutter # (String) The description of the web app and PWA.
+
+  windows:
+    app_name: EssenceAppMapLibreImage
+    organization: EssenceAppMapLibreImage
+    copyright_notice: Copyright © 2024 nventive. All rights reserved. # (String) The legal copyright of the windows app.
+    exe_name: EssenceAppMapLibreImage
